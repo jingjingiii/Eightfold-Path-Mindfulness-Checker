@@ -60,3 +60,5 @@ def run_dharma_check() -> None:
 
 if __name__ == "__main__":
     run_dharma_check()
+
+# 팔정도 점검 커밋 추가: 흔들리지 않는 기준을 세운다
